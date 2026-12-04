@@ -15,7 +15,15 @@
    regras (database.rules.json) e o login do painel.
    ========================================================================= */
 
-window.OSCAR_FIREBASE = null;
+window.OSCAR_FIREBASE = {
+  apiKey: "AIzaSyCpH18ybnlT8376NJRxXg1ay57pRUGPlgI",
+  authDomain: "oscar-atos-one.firebaseapp.com",
+  databaseURL: "https://oscar-atos-one-default-rtdb.firebaseio.com",
+  projectId: "oscar-atos-one",
+  storageBucket: "oscar-atos-one.firebasestorage.app",
+  messagingSenderId: "276899861772",
+  appId: "1:276899861772:web:c98a9ce825550c76a9e529"
+};
 
 /* Exemplo de como fica depois de colar:
 window.OSCAR_FIREBASE = {
